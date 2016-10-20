@@ -36,9 +36,6 @@ Email:2458238922@qq.com
 
  [Product Backlog](https://github.com/zhongjiayang/Handsome/wiki/Product-Backlog)
 
-功能需求
-
-![](http://a1.qpic.cn/psb?/V11G9nCC4LbJgf/.edrBfwYhB2R4jKaHRfwl9cXN8BcjF35LFfCoq2icRI!/b/dHcBAAAAAAAA&bo=LAIEAgAAAAADAA0!&rf=viewer_4)
 # Architecture and Design
 
 # Scrum Meeting
