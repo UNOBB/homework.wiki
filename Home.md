@@ -37,7 +37,9 @@ Email:2458238922@qq.com
  [Product Backlog](https://github.com/zhongjiayang/Handsome/wiki/Product-Backlog)
 
 # Architecture and Design
-![Architecture](http://a1.qpic.cn/psb?/V11G9nCC4LbJgf/R6DnUPK7nS*Auf1HvsaqNaJdslVBcsJAbz4XY4bhJFY!/b/dMYAAAAAAAAA&bo=KgI8AQAAAAADBzc!&rf=viewer_4)
+
+[Architecture](http://a1.qpic.cn/psb?/V11G9nCC4LbJgf/R6DnUPK7nS*Auf1HvsaqNaJdslVBcsJAbz4XY4bhJFY!/b/dMYAAAAAAAAA&bo=KgI8AQAAAAADBzc!&rf=viewer_4)
+
 # Scrum Meeting
 [Meeting](https://github.com/zhongjiayang/Handsome/wiki/Meeting)
 
