@@ -35,8 +35,16 @@ Email:2458238922@qq.com
 # Product Backlog
 
 # Architecture and Design
-# 会议记录
+
+# Scrum Meeting
 [Meeting](https://github.com/zhongjiayang/Handsome/wiki/Meeting)
+
+# Planing
+
+# Demo
+
+# Tools
+
 # 任务分配
 需求分析；刘小强
 
