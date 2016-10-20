@@ -32,6 +32,9 @@ Email:2458238922@qq.com
 
 服务端：主动控制客户端；发送数据等给客户端；查看客户端的应用程序；接收；数据库；管理员认证；
 
+# Product Backlog
+
+# Architecture and Design
 # 会议记录
 [Meeting](https://github.com/zhongjiayang/Handsome/wiki/Meeting)
 # 任务分配
