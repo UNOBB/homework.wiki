@@ -38,7 +38,7 @@ Email:2458238922@qq.com
 
 # Architecture and Design
 
-[Architecture](http://a1.qpic.cn/psb?/V11G9nCC4LbJgf/R6DnUPK7nS*Auf1HvsaqNaJdslVBcsJAbz4XY4bhJFY!/b/dMYAAAAAAAAA&bo=KgI8AQAAAAADBzc!&rf=viewer_4)
+[Architecture and Design](https://github.com/UNOBB/homework/wiki/Architecture-and-Design)
 
 # Scrum Meeting
 [Meeting](https://github.com/zhongjiayang/Handsome/wiki/Meeting)
