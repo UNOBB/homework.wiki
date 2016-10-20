@@ -46,6 +46,7 @@ Email:2458238922@qq.com
 # Planing
 [Planning](https://github.com/zhongjiayang/Handsome/wiki/Planning)
 # Demo
+[Demo2](http://yun.baidu.com/play/video#video/path=%2FIMG_2619.MP4&t=-1)
 
 # Tools
 
