@@ -44,7 +44,7 @@ Email:2458238922@qq.com
 [Meeting](https://github.com/zhongjiayang/Handsome/wiki/Meeting)
 
 # Planing
-
+[Planning](https://github.com/zhongjiayang/Handsome/wiki/Planning)
 # Demo
 
 # Tools
