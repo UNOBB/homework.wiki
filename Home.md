@@ -20,7 +20,7 @@ GithubID:changfan
 
 Email:2458238922@qq.com
 
-Short description of this software
+# Short description of this software
 
 本文档用于叙述远程桌面监控的需求，便于教师的管理。预定的合法读者为在校学生，在职教师。
 
