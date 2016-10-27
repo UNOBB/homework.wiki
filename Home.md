@@ -39,6 +39,8 @@ Email:2458238922@qq.com
 # Product Backlog
 
  [Product Backlog](https://github.com/zhongjiayang/Handsome/wiki/Product-Backlog)
+
+   https://github.com/changfan/333/blob/master/%E5%8A%9F%E8%83%BD%E9%9C%80%E6%B1%82.doc
 ***
 # Architecture and Design
 
