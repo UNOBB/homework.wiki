@@ -53,9 +53,7 @@ Email:2458238922@qq.com
 # Scrum Meeting
 [Meeting](https://github.com/zhongjiayang/Handsome/wiki/Meeting)
 ***
-# Planing
-[Planning](https://github.com/zhongjiayang/Handsome/wiki/Planning)
-***
+
 # Demo
 [Demo1](http://pan.baidu.com/s/1kVCtrRT)
 
