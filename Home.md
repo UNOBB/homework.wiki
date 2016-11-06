@@ -55,7 +55,7 @@ Email:2458238922@qq.com
 ***
 
 # Demo
-[Demo1](http://pan.baidu.com/s/1kVCtrRT)
+[Demo1](https://github.com/zhongjiayang/Handsome/wiki/Demo1)
 
 [Demo2](http://pan.baidu.com/s/1kVCtrRT)
 
