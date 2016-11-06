@@ -45,6 +45,11 @@ Email:2458238922@qq.com
 
 [Architecture and Design](https://github.com/zhongjiayang/Handsome/wiki/Architecture-and-Design)
 ***
+
+# Planing
+[Planning](https://github.com/zhongjiayang/Handsome/wiki/Planning)
+***
+
 # Scrum Meeting
 [Meeting](https://github.com/zhongjiayang/Handsome/wiki/Meeting)
 ***
